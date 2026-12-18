@@ -1,6 +1,6 @@
 {
   "schema": "kawin-ai-registry/2",
-  "revision": "2026.12.17-r1",
+  "revision": "2026.12.19-r1",
   "displayCurrency": "INR",
   "sources": {
     "anthropic-pricing": {
@@ -155,21 +155,21 @@
     },
     "codex-release": {
       "publisher": "OpenAI (GitHub)",
-      "title": "openai/codex release rust-v0.178.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-      "accessed": "2026-12-17"
+      "title": "openai/codex release rust-v0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "accessed": "2026-12-19"
     },
     "openhands-release": {
       "publisher": "OpenHands (GitHub)",
-      "title": "OpenHands release v1.54.0",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0",
-      "accessed": "2026-12-17"
+      "title": "OpenHands release v1.55.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0",
+      "accessed": "2026-12-19"
     },
     "litellm-release": {
       "publisher": "BerriAI (GitHub)",
-      "title": "litellm release v1.114.0",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0",
-      "accessed": "2026-12-17"
+      "title": "litellm release v1.114.1",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.1",
+      "accessed": "2026-12-19"
     },
     "openrouter-auto": {
       "publisher": "OpenRouter",
@@ -243,7 +243,7 @@
     "repos": {
       "label": "Tracked repository releases",
       "basis": "primary-source",
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-19"
     },
     "editorial": {
       "label": "Editorial guidance (opinion, not measured data)",
@@ -908,11 +908,11 @@
       "category": "repos",
       "repo": "openai/codex",
       "area": "AI coding tools",
-      "release": "rust-v0.178.0",
-      "date": "2026-12-15",
+      "release": "rust-v0.179.0",
+      "date": "2026-12-17",
       "licence": "Apache-2.0",
       "note": "Frequent stable and pre-release tags; pin versions and read release notes before upgrading.",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-19",
       "sources": [
         "codex-release"
       ]
@@ -922,11 +922,11 @@
       "category": "repos",
       "repo": "OpenHands/OpenHands",
       "area": "AI agents",
-      "release": "v1.54.0",
-      "date": "2026-12-12",
+      "release": "v1.55.0",
+      "date": "2026-12-18",
       "licence": "MIT",
       "note": "The repository moved from All-Hands-AI/OpenHands to OpenHands/OpenHands; update bookmarks and clones.",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-19",
       "sources": [
         "openhands-release"
       ]
@@ -936,11 +936,11 @@
       "category": "repos",
       "repo": "BerriAI/litellm",
       "area": "Routing / agent infrastructure",
-      "release": "v1.114.0",
-      "date": "2026-12-16",
+      "release": "v1.114.1",
+      "date": "2026-12-18",
       "licence": "Not detected by GitHub",
       "note": "Several release lines ship in parallel; choose one and test upgrades before production.",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-19",
       "sources": [
         "litellm-release"
       ]

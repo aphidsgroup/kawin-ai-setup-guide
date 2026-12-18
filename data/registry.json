@@ -1,6 +1,6 @@
 {
   "schema": "kawin-ai-registry/2",
-  "revision": "2026.12.19-r1",
+  "revision": "2026.12.19-r2",
   "displayCurrency": "INR",
   "sources": {
     "anthropic-pricing": {
@@ -161,8 +161,8 @@
     },
     "openhands-release": {
       "publisher": "OpenHands (GitHub)",
-      "title": "OpenHands release v1.55.0",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0",
+      "title": "OpenHands release v1.56.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0",
       "accessed": "2026-12-19"
     },
     "litellm-release": {
@@ -922,7 +922,7 @@
       "category": "repos",
       "repo": "OpenHands/OpenHands",
       "area": "AI agents",
-      "release": "v1.55.0",
+      "release": "v1.56.0",
       "date": "2026-12-18",
       "licence": "MIT",
       "note": "The repository moved from All-Hands-AI/OpenHands to OpenHands/OpenHands; update bookmarks and clones.",

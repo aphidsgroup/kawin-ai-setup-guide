@@ -1,6 +1,6 @@
 {
   "schema": "kawin-ai-registry/2",
-  "revision": "2026.12.19-r2",
+  "revision": "2026.12.20-r1",
   "displayCurrency": "INR",
   "sources": {
     "anthropic-pricing": {
@@ -161,15 +161,15 @@
     },
     "openhands-release": {
       "publisher": "OpenHands (GitHub)",
-      "title": "OpenHands release v1.56.0",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0",
-      "accessed": "2026-12-19"
+      "title": "OpenHands release v1.57.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
+      "accessed": "2026-12-20"
     },
     "litellm-release": {
       "publisher": "BerriAI (GitHub)",
-      "title": "litellm release v1.114.1",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.1",
-      "accessed": "2026-12-19"
+      "title": "litellm release v1.114.2",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
+      "accessed": "2026-12-20"
     },
     "openrouter-auto": {
       "publisher": "OpenRouter",
@@ -243,7 +243,7 @@
     "repos": {
       "label": "Tracked repository releases",
       "basis": "primary-source",
-      "asOf": "2026-12-19"
+      "asOf": "2026-12-20"
     },
     "editorial": {
       "label": "Editorial guidance (opinion, not measured data)",
@@ -922,11 +922,11 @@
       "category": "repos",
       "repo": "OpenHands/OpenHands",
       "area": "AI agents",
-      "release": "v1.56.0",
+      "release": "v1.57.0",
       "date": "2026-12-18",
       "licence": "MIT",
       "note": "The repository moved from All-Hands-AI/OpenHands to OpenHands/OpenHands; update bookmarks and clones.",
-      "asOf": "2026-12-19",
+      "asOf": "2026-12-20",
       "sources": [
         "openhands-release"
       ]
@@ -936,11 +936,11 @@
       "category": "repos",
       "repo": "BerriAI/litellm",
       "area": "Routing / agent infrastructure",
-      "release": "v1.114.1",
-      "date": "2026-12-18",
+      "release": "v1.114.2",
+      "date": "2026-12-19",
       "licence": "Not detected by GitHub",
       "note": "Several release lines ship in parallel; choose one and test upgrades before production.",
-      "asOf": "2026-12-19",
+      "asOf": "2026-12-20",
       "sources": [
         "litellm-release"
       ]

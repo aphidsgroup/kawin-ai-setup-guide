@@ -1,6 +1,6 @@
 {
   "schema": "kawin-ai-registry/2",
-  "revision": "2026.12.20-r1",
+  "revision": "2026.12.22-r1",
   "displayCurrency": "INR",
   "sources": {
     "anthropic-pricing": {
@@ -161,9 +161,9 @@
     },
     "openhands-release": {
       "publisher": "OpenHands (GitHub)",
-      "title": "OpenHands release v1.57.0",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
-      "accessed": "2026-12-20"
+      "title": "OpenHands release v1.58.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
+      "accessed": "2026-12-22"
     },
     "litellm-release": {
       "publisher": "BerriAI (GitHub)",
@@ -243,7 +243,7 @@
     "repos": {
       "label": "Tracked repository releases",
       "basis": "primary-source",
-      "asOf": "2026-12-20"
+      "asOf": "2026-12-22"
     },
     "editorial": {
       "label": "Editorial guidance (opinion, not measured data)",
@@ -922,11 +922,11 @@
       "category": "repos",
       "repo": "OpenHands/OpenHands",
       "area": "AI agents",
-      "release": "v1.57.0",
-      "date": "2026-12-18",
+      "release": "v1.58.0",
+      "date": "2026-12-21",
       "licence": "MIT",
-      "note": "The repository moved from All-Hands-AI/OpenHands to OpenHands/OpenHands; update bookmarks and clones.",
-      "asOf": "2026-12-20",
+      "note": "Adds service-account conversation follow-up in All Hands Mode, factory metric cards and provider-connection management from the Agent page; test upgrades before production.",
+      "asOf": "2026-12-22",
       "sources": [
         "openhands-release"
       ]

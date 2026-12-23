@@ -1,31 +1,37 @@
 {
   "schema": "kawin-ai-registry/2",
-  "revision": "2026.12.22-r1",
+  "revision": "2026.12.24-r1",
   "displayCurrency": "INR",
   "sources": {
     "anthropic-pricing": {
       "publisher": "Anthropic",
       "title": "Claude API pricing",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "accessed": "2026-12-17"
+      "accessed": "2026-12-24"
     },
     "anthropic-models": {
       "publisher": "Anthropic",
       "title": "Claude models overview",
       "url": "https://platform.claude.com/docs/en/models/overview",
-      "accessed": "2026-12-17"
+      "accessed": "2026-12-24"
     },
     "anthropic-release-notes": {
       "publisher": "Anthropic",
       "title": "Claude Platform release notes",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "accessed": "2026-12-17"
+      "accessed": "2026-12-24"
     },
-    "anthropic-model-sonnet-5-5": {
+    "anthropic-model-sonnet-5-6": {
       "publisher": "Anthropic",
-      "title": "Claude Sonnet 5.5 model overview",
-      "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
-      "accessed": "2026-12-17"
+      "title": "Claude Sonnet 5.6 model overview",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "accessed": "2026-12-24"
+    },
+    "anthropic-model-opus-5-6": {
+      "publisher": "Anthropic",
+      "title": "Claude Opus 5.6 model overview",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "accessed": "2026-12-24"
     },
     "anthropic-model-haiku-5-5": {
       "publisher": "Anthropic",
@@ -115,7 +121,7 @@
       "publisher": "Google",
       "title": "Gemini API release notes",
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
-      "accessed": "2026-12-17"
+      "accessed": "2026-12-24"
     },
     "frb-h10-inr": {
       "publisher": "US Federal Reserve Board",
@@ -155,21 +161,21 @@
     },
     "codex-release": {
       "publisher": "OpenAI (GitHub)",
-      "title": "openai/codex release rust-v0.179.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-      "accessed": "2026-12-19"
+      "title": "openai/codex release rust-v0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "accessed": "2026-12-24"
     },
     "openhands-release": {
       "publisher": "OpenHands (GitHub)",
-      "title": "OpenHands release v1.58.0",
-      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
-      "accessed": "2026-12-22"
+      "title": "OpenHands release v1.59.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0",
+      "accessed": "2026-12-24"
     },
     "litellm-release": {
       "publisher": "BerriAI (GitHub)",
-      "title": "litellm release v1.114.2",
-      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2",
-      "accessed": "2026-12-20"
+      "title": "litellm release v1.115.0",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0",
+      "accessed": "2026-12-24"
     },
     "openrouter-auto": {
       "publisher": "OpenRouter",
@@ -300,21 +306,22 @@
       }
     },
     {
-      "id": "claude-opus-5-5",
+      "id": "claude-opus-5-6",
       "category": "model-pricing",
       "provider": "Anthropic",
-      "name": "Claude Opus 5.5",
-      "apiId": "claude-opus-5-5",
+      "name": "Claude Opus 5.6",
+      "apiId": "claude-opus-5-6",
       "status": "ga",
       "inputUsdPerMTok": 4,
       "outputUsdPerMTok": 20,
       "contextTokens": 1000000,
       "maxOutputTokens": 128000,
       "pricingNote": "",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-24",
       "sources": [
         "anthropic-pricing",
-        "anthropic-models"
+        "anthropic-models",
+        "anthropic-model-opus-5-6"
       ],
       "editorial": {
         "role": "premium",
@@ -323,22 +330,22 @@
       }
     },
     {
-      "id": "claude-sonnet-5-5",
+      "id": "claude-sonnet-5-6",
       "category": "model-pricing",
       "provider": "Anthropic",
-      "name": "Claude Sonnet 5.5",
-      "apiId": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.6",
+      "apiId": "claude-sonnet-5-6",
       "status": "ga",
       "inputUsdPerMTok": 2,
       "outputUsdPerMTok": 10,
       "contextTokens": 1000000,
       "maxOutputTokens": 128000,
       "pricingNote": "",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-24",
       "sources": [
         "anthropic-pricing",
         "anthropic-models",
-        "anthropic-model-sonnet-5-5"
+        "anthropic-model-sonnet-5-6"
       ],
       "editorial": {
         "role": "balanced",
@@ -733,26 +740,27 @@
       "category": "launches",
       "provider": "Google",
       "model": "Gemini 4 Argon",
-      "date": "2026-10-13",
-      "changed": "Google released Gemini 4 Argon generally available for complex coding, agentic, math and science tasks.",
-      "editorialAction": "Evaluate it on a representative coding and agentic test set before changing production routes.",
-      "asOf": "2026-12-17",
+      "date": "2026-12-15",
+      "changed": "Google's release notes mark Gemini 4 Argon deprecated and no longer available.",
+      "editorialAction": "Do not route new workloads to it; remove or replace any existing integration.",
+      "asOf": "2026-12-24",
       "sources": [
         "google-changelog"
       ]
     },
     {
-      "id": "launch-claude-opus-5-5",
+      "id": "launch-claude-opus-5-6",
       "category": "launches",
       "provider": "Anthropic",
-      "model": "Claude Opus 5.5",
-      "date": "2026-09-22",
-      "changed": "Anthropic launched Claude Opus 5.5 for long-running agentic coding and knowledge work, with a 1M-token context window and 128K max output.",
+      "model": "Claude Opus 5.6",
+      "date": "2026-12-21",
+      "changed": "Anthropic launched Claude Opus 5.6 for long-running agentic coding and knowledge work, with a 1M-token context window and 128K max output.",
       "editorialAction": "Evaluate as the premium escalation tier; compare cost per successful task with Fable 5.2.",
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-24",
       "sources": [
         "anthropic-release-notes",
-        "anthropic-pricing"
+        "anthropic-pricing",
+        "anthropic-model-opus-5-6"
       ]
     },
     {
@@ -908,11 +916,11 @@
       "category": "repos",
       "repo": "openai/codex",
       "area": "AI coding tools",
-      "release": "rust-v0.179.0",
-      "date": "2026-12-17",
+      "release": "rust-v0.180.0",
+      "date": "2026-12-23",
       "licence": "Apache-2.0",
       "note": "Frequent stable and pre-release tags; pin versions and read release notes before upgrading.",
-      "asOf": "2026-12-19",
+      "asOf": "2026-12-24",
       "sources": [
         "codex-release"
       ]
@@ -922,11 +930,11 @@
       "category": "repos",
       "repo": "OpenHands/OpenHands",
       "area": "AI agents",
-      "release": "v1.58.0",
-      "date": "2026-12-21",
+      "release": "v1.59.0",
+      "date": "2026-12-23",
       "licence": "MIT",
-      "note": "Adds service-account conversation follow-up in All Hands Mode, factory metric cards and provider-connection management from the Agent page; test upgrades before production.",
-      "asOf": "2026-12-22",
+      "note": "Adds browser chat-message queuing and reusable Factory metric-card placement/options; test upgrades before production.",
+      "asOf": "2026-12-24",
       "sources": [
         "openhands-release"
       ]
@@ -936,11 +944,11 @@
       "category": "repos",
       "repo": "BerriAI/litellm",
       "area": "Routing / agent infrastructure",
-      "release": "v1.114.2",
-      "date": "2026-12-19",
+      "release": "v1.115.0",
+      "date": "2026-12-22",
       "licence": "Not detected by GitHub",
       "note": "Several release lines ship in parallel; choose one and test upgrades before production.",
-      "asOf": "2026-12-20",
+      "asOf": "2026-12-24",
       "sources": [
         "litellm-release"
       ]
@@ -962,7 +970,7 @@
         "title": "Balanced default",
         "modelIds": [
           "gpt-6-2-sol",
-          "claude-sonnet-5-5"
+          "claude-sonnet-5-6"
         ],
         "note": "Same list price for the standard workload; choose by your own eval results, then keep the other as fallback."
       },
@@ -976,11 +984,11 @@
       {
         "title": "Hard-problem escalation",
         "modelIds": [
-          "claude-opus-5-5",
+          "claude-opus-5-6",
           "claude-fable-5-2",
           "gpt-6-3-astra"
         ],
-        "note": "Escalate to Opus 5.5 first; reserve Fable 5.2 or GPT-6.3 Astra for failures and high-stakes work."
+        "note": "Escalate to Opus 5.6 first; reserve Fable 5.2 or GPT-6.3 Astra for failures and high-stakes work."
       },
       {
         "title": "GPU experiments",
@@ -1089,7 +1097,7 @@
       ],
       "compareWith": [
         "claude-fable-5-2",
-        "claude-opus-5-5",
+        "claude-opus-5-6",
         "gpt-6-2-sol"
       ]
     },
@@ -1236,19 +1244,19 @@
             "Frontier escalation",
             "Claude Fable 5.2",
             "GPT-6.3 Astra",
-            "Claude Opus 5.5",
+            "Claude Opus 5.6",
             "Astra has the highest tracked list price; Fable 5.2 is also a premium escalation tier"
           ],
           [
             "Coding and repository work",
             "OpenRouter Pareto Router",
             "GPT-6.2 Sol",
-            "Claude Opus 5.5",
+            "Claude Opus 5.6",
             "Keep coding on a specialist route and test candidates on your repositories"
           ],
           [
             "Complex autonomous agents",
-            "Claude Opus 5.5",
+            "Claude Opus 5.6",
             "GPT-6.2 Sol",
             "Gemini 3.8 Flash",
             "Measure cost per successful task, not price per token"
@@ -1256,15 +1264,15 @@
           [
             "Balanced production model",
             "GPT-6.2 Sol",
-            "Claude Sonnet 5.5",
+            "Claude Sonnet 5.6",
             "Gemini 3.8 Flash",
-            "Sol and Sonnet 5.5 share the same list price for the standard workload"
+            "Sol and Sonnet 5.6 share the same list price for the standard workload"
           ],
           [
             "Million-token processing",
             "Gemini 3.8 Flash",
             "GPT-6 Luna",
-            "Claude Sonnet 5.5",
+            "Claude Sonnet 5.6",
             "All three list roughly 1M-token context; long-prompt surcharges differ by provider"
           ],
           [
@@ -1369,13 +1377,13 @@
           [
             "Tier 2 — Skilled agents",
             "12–25%",
-            "GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 3.8 Flash",
+            "GPT-6.2 Sol, Claude Sonnet 5.6, Gemini 3.8 Flash",
             "Planning, analysis, stronger coding and workflow decisions"
           ],
           [
             "Tier 3 — Expert escalation",
             "2–5%",
-            "Claude Opus 5.5, Claude Fable 5.2, GPT-6.3 Astra",
+            "Claude Opus 5.6, Claude Fable 5.2, GPT-6.3 Astra",
             "Critical reasoning, difficult debugging, architecture and final verification"
           ]
         ],
@@ -2297,7 +2305,7 @@
           ],
           [
             "Repo-wide reasoning",
-            "Claude Opus 5.5 / GPT-6.2 Sol, escalating to Claude Fable 5.2 / GPT-6.3 Astra",
+            "Claude Opus 5.6 / GPT-6.2 Sol, escalating to Claude Fable 5.2 / GPT-6.3 Astra",
             "Bounded frontier candidates behind internal evidence",
             "When repository or terminal-agent results shift materially"
           ],
@@ -2368,7 +2376,7 @@
           [
             "T3 Balanced",
             "Professional work",
-            "GPT-6.2 Sol, Claude Sonnet 5.5",
+            "GPT-6.2 Sol, Claude Sonnet 5.6",
             "Reliability and tooling",
             "Tool use, latency or quality change meaningfully"
           ],
@@ -2382,7 +2390,7 @@
           [
             "T5 Frontier",
             "Difficult or high-risk work",
-            "Claude Opus 5.5, Claude Fable 5.2, GPT-6.3 Astra",
+            "Claude Opus 5.6, Claude Fable 5.2, GPT-6.3 Astra",
             "Maximum capability, highest cost",
             "Shadow-test by work type before promotion"
           ],
@@ -2418,50 +2426,50 @@
           [
             "Long summarisation and documents",
             "Gemini 3.1 Flash-Lite",
-            "Gemini 3.8 Flash / Claude Sonnet 5.5",
-            "Claude Opus 5.5",
+            "Gemini 3.8 Flash / Claude Sonnet 5.6",
+            "Claude Opus 5.6",
             "Route by document size, modality and risk"
           ],
           [
             "Research and web synthesis",
             "Gemini 3.8 Flash + retrieval",
-            "GPT-6.2 Sol / Claude Sonnet 5.5",
+            "GPT-6.2 Sol / Claude Sonnet 5.6",
             "Claude Fable 5.2 / GPT-6.3 Astra + verifier",
             "Ground first, then escalate synthesis"
           ],
           [
             "Coding and repository work",
             "Pareto Router low-score band",
-            "GPT-6.2 Sol / Claude Sonnet 5.5",
-            "Claude Opus 5.5 / GPT-6.3 Astra",
+            "GPT-6.2 Sol / Claude Sonnet 5.6",
+            "Claude Opus 5.6 / GPT-6.3 Astra",
             "Use coding-specific routing, not generic text rankings"
           ],
           [
             "Agentic automation",
             "GPT-6 Luna",
             "Gemini 3.8 Flash / GPT-6.2 Sol",
-            "Claude Opus 5.5 supervisor + verifier",
+            "Claude Opus 5.6 supervisor + verifier",
             "Cheap models work; stronger models supervise exceptions"
           ],
           [
             "Business and financial analysis",
             "GPT-6 Luna",
-            "GPT-6.2 Sol / Claude Sonnet 5.5",
-            "Claude Opus 5.5 + deterministic calculations",
+            "GPT-6.2 Sol / Claude Sonnet 5.6",
+            "Claude Opus 5.6 + deterministic calculations",
             "Optimise cost per successful analysis"
           ],
           [
             "Writing and public comms",
             "Gemini 3.8 Flash",
-            "Claude Sonnet 5.5",
-            "Claude Opus 5.5",
+            "Claude Sonnet 5.6",
+            "Claude Opus 5.6",
             "Pay premium only when reputation matters"
           ],
           [
             "Vision and screenshots",
             "Gemini 3.1 Flash-Lite",
             "Gemini 3.8 Flash / GPT-6.2 Sol",
-            "Claude Opus 5.5",
+            "Claude Opus 5.6",
             "Escalate for harder visual reasoning"
           ],
           [
@@ -2686,13 +2694,13 @@
           ],
           [
             "COMPLEX",
-            "GPT-6.2 Sol / Claude Sonnet 5.5 / Pareto high-score pool",
+            "GPT-6.2 Sol / Claude Sonnet 5.6 / Pareto high-score pool",
             "Coding, planning and deeper analysis",
             "Should not absorb routine requests"
           ],
           [
             "REASONING",
-            "Claude Opus 5.5 / Claude Fable 5.2 / GPT-6.3 Astra",
+            "Claude Opus 5.6 / Claude Fable 5.2 / GPT-6.3 Astra",
             "High-risk decisions and final reviews",
             "Keep sparse; evaluate per workload"
           ],
@@ -2704,7 +2712,7 @@
           ],
           [
             "long_document=true",
-            "Gemini 3.8 Flash / Claude Sonnet 5.5",
+            "Gemini 3.8 Flash / Claude Sonnet 5.6",
             "Large PDFs and long reports",
             "Context size alone should not justify premium escalation"
           ],
